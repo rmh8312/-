@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Fredoka", ui-sans-serif, system-ui, sans-serif;
+  --color-brand-blue: #4D96FF;
+  --color-brand-yellow: #FFD93D;
+  --color-brand-red: #FF6B6B;
+  --color-brand-bg: #F7FAFF;
+  --color-brand-text: #2D3436;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-brand-bg text-brand-text;
+  }
+}
+
+.bubble-bot {
+  border-top-left-radius: 4px !important;
+}
+
+.bubble-user {
+  border-top-right-radius: 4px !important;
+}
+
+.markdown-body {
+  @apply leading-relaxed;
+}
+
+.markdown-body p {
+  @apply mb-2;
+}
